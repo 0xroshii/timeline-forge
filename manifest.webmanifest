@@ -1,0 +1,16 @@
+{
+  "name": "Timeline Forge",
+  "short_name": "Timeline Forge",
+  "description": "Autodesk Fusion (Fusion 360) CAD study game - constrain 2D sketches, rebuild 3D parts in a timeline viewport, race default shortcuts, and master CAD workflows.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2a2d32",
+  "theme_color": "#2a2d32",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
